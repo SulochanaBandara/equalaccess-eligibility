@@ -1,0 +1,20 @@
+{
+  "name": "equalaccess-eligibility",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Deterministic eligibility checks for educational opportunities.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/olympiad.js"
+  }
+}
